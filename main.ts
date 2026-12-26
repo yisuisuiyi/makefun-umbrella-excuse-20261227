@@ -1,2 +1,6 @@
-import { writeFileSync } from 'fs';
-writeFileSync('/output/entry.txt', 'In my defense, you opened me inside-out into a sideways gust, aimed me at a puddle, and expected loyalty from a $9 umbrella that had already survived a hundred drizzles.');
+import { writeFileSync } from "node:fs";
+
+const excuse =
+  "I didn't break, I resigned: you opened me into a sideways gust outside the station and expected a $6 convenience-store umbrella to fight weather it was never hired for.";
+
+writeFileSync("/output/entry.txt", excuse, "utf8");
